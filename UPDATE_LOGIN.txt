@@ -1,0 +1,34 @@
+PENAMBAHAN LOGIN ADMIN DAN SISWA
+
+DATABASE YANG SUDAH ADA:
+1. Buka phpMyAdmin.
+2. Pilih database db_sekolah.
+3. Import file update_login.sql.
+
+INSTALASI BARU:
+- Import database.sql seperti biasa. File ini sudah berisi tabel akun dan admin awal.
+
+LOGIN ADMIN AWAL:
+- Username: admin
+- Password: admin12345
+- Setelah masuk, buka Ganti Password untuk mengganti password awal.
+
+MEMBUAT LOGIN SISWA:
+1. Login sebagai admin.
+2. Pastikan data siswa sudah dibuat.
+3. Buka menu Akun Siswa.
+4. Pilih siswa, lalu tentukan password minimal 6 karakter.
+5. Username siswa otomatis menggunakan NIS.
+
+AKSES SISWA:
+- Login memakai NIS dan password dari admin.
+- Siswa hanya dapat mengerjakan ujian dengan identitasnya sendiri.
+- Siswa hanya dapat melihat skor dan riwayat ujiannya sendiri.
+- Siswa dapat mengganti password sendiri.
+
+AKSES ADMIN:
+- Mengelola siswa, pelatihan, bank soal, akun siswa, dan seluruh hasil ujian.
+
+PENTING: Jangan gunakan password awal admin pada server publik. Gunakan HTTPS,
+aktifkan backup database, dan lakukan pengamanan tambahan sebelum aplikasi dipakai
+untuk ujian resmi.
